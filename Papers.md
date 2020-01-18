@@ -1,2 +1,2 @@
 1. [Robot Rights? Let's Talk about Human Welfare Instead](https://arxiv.org/abs/2001.05046v1), Abeba Birhane
-2. [Critiquing_the_Reasons_for_Making_Artificial_Moral.pdf] (https://link.springer.com/article/10.1007%2Fs11948-018-0030-8), Aimee van Wynsberghe, Scott Robbins
+2. [Critiquing_the_Reasons_for_Making_Artificial_Moral.pdf](https://link.springer.com/article/10.1007%2Fs11948-018-0030-8), Aimee van Wynsberghe, Scott Robbins
