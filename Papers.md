@@ -1,1 +1,1 @@
-[Robot Rights? Let's Talk about Human Welfare Instead](https://arxiv.org/abs/2001.05046v1) Abeba Birhane
+[Robot Rights? Let's Talk about Human Welfare Instead](https://arxiv.org/abs/2001.05046v1), Abeba Birhane
